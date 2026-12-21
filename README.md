@@ -4,11 +4,15 @@ Public home of the FreshMart Android apps, so customers can install them without
 a GitHub account. The source code lives in a separate private repository.
 
 **Customer app (always the newest):**
-https://github.com/fahmed50028/freshmart-downloads/releases/latest/download/freshmart-customer.apk
+https://github.com/fahmed50028/freshmart-downloads/raw/main/freshmart-customer.apk
 
 The shop's own page `/app` links to the address above.
 
 ## Publishing a new version
 
-Create a new release here with the tag `vX.Y.Z` and attach the customer APK
-named exactly `freshmart-customer.apk`. The "latest" link moves to it on its own.
+Replace `freshmart-customer.apk` on `main` with the new build (same file name)
+and note the version below. The link above then serves it.
+
+| Version | Date |
+|---|---|
+| 1.3.0 | 2026-12-21 |
