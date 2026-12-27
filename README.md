@@ -15,4 +15,5 @@ and note the version below. The link above then serves it.
 
 | Version | Date |
 |---|---|
-| 1.3.0 | 2026-12-21 |
+| 1.3.0 (build 7) | 2026-12-27 |
+| 1.3.0 (build 6) | 2026-12-21 |
